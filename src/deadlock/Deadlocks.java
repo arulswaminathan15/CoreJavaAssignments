@@ -1,4 +1,4 @@
-package javasla;
+package deadlock;
 
 class Main {
 
